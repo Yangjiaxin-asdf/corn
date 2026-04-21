@@ -1,0 +1,11 @@
+jobs:
+  - id: hello-every-5s
+    job: hello
+    trigger: interval
+    args:
+      seconds: 5
+  - id: heartbeat-every-2s
+    job: heartbeat
+    trigger: interval
+    args:
+      seconds: 2
